@@ -1,0 +1,25 @@
+<h2>Dashboard RH</h2>
+<table>
+  <thead>
+    <tr>
+      <th>#</th>
+      <th>Utilisateur</th>
+      <th>Email</th>
+      <th>Fichier</th>
+      <th>Rang</th>
+      <th>Uploadé le</th>
+      <th>Contacter</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let cv of cvs; let i = index">
+      <td>{{ i + 1 }}</td>
+      <td>{{ cv.username }}</td>
+      <td>{{ cv.email }}</td>
+      <td>{{ cv.filename }}</td>
+      <td>{{ cv.rank }}</td>
+      <td>{{ cv.upload_time }}</td>
+      <td><a [href]="'mailto:' + cv.email">Email</a></td>
+    </tr>
+  </tbody>
+</table>

@@ -1,0 +1,18 @@
+.landing-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100%; /* occupe tout l'espace du .content */
+  text-align: center;
+  color: white; /* texte visible sur fond noir */
+}
+
+.landing-image {
+  width: 300px;
+  height: auto;
+  border: 3px solid white;      /* contour pour ressortir sur le noir */
+  border-radius: 10px;
+  box-shadow: 0 0 20px white;   /* halo lumineux */
+  margin-bottom: 20px;
+}

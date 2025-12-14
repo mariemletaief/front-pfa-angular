@@ -1,0 +1,19 @@
+<div class="form-container">
+    <h2>Register</h2>
+    <form [formGroup]="registerForm" (ngSubmit)="onSubmit()">
+      <label>Username</label>
+      <input type="text" formControlName="username" placeholder="Entrez votre username">
+  
+      <label>Email</label>
+      <input type="email" formControlName="email" placeholder="Entrez votre email">
+  
+      <label>Password</label>
+      <input type="password" formControlName="password" placeholder="Entrez votre mot de passe">
+  
+      <input type="submit" value="Register">
+    </form>
+    <div class="link-text">
+      Vous avez déjà un compte ? <a routerLink="/login">Login</a>
+    </div>
+  </div>
+  
